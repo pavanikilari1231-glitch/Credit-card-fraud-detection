@@ -16,7 +16,7 @@ Easy-to-use command-line interface for training and prediction
 Requirements
 The project requires the following Python libraries:
 
-Python 3.x
+Python 3
 
 pandas
 
@@ -29,3 +29,4 @@ matplotlib
 seaborn
 
 xgboost (optional)
+
